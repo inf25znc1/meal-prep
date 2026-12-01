@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.DS_Store
+
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+*.local
+
+# Supabase local
+supabase/.branches
+supabase/.temp
