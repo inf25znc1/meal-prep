@@ -1,0 +1,457 @@
+{
+ "version": "1.0",
+ "sets": {
+  "A": {
+   "prep_day": "Неділя",
+   "days": 4,
+   "label": "Пн–Чт",
+   "meals": [
+    {
+     "type": "Сніданок",
+     "name": "Overnight Oats з бананом",
+     "shared": true,
+     "components": [
+      {
+       "name": "Oats",
+       "ingredients": [
+        {
+         "name": "Вівсянка",
+         "person_tag": null,
+         "roman_portion": "60 г",
+         "wife_portion": "60 г",
+         "total": "480 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Карпатський йогурт",
+         "person_tag": null,
+         "roman_portion": "120 г",
+         "wife_portion": "120 г",
+         "total": "960 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Молоко Селянське",
+         "person_tag": "r",
+         "roman_portion": "150 г",
+         "wife_portion": "150 г",
+         "total": "600 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Молоко рослинне (овес)",
+         "person_tag": "d",
+         "roman_portion": "150 г",
+         "wife_portion": "150 г",
+         "total": "600 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Банан",
+         "person_tag": null,
+         "roman_portion": "80 г",
+         "wife_portion": "80 г",
+         "total": "640 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      }
+     ],
+     "macros": {
+      "roman": {
+       "kcal": 439,
+       "protein": 18,
+       "fat": 12,
+       "carbs": 65
+      },
+      "wife": {
+       "kcal": 418,
+       "protein": 15,
+       "fat": 10,
+       "carbs": 68
+      }
+     }
+    },
+    {
+     "type": "Обід",
+     "name": "Курячі мітболи з гречкою",
+     "shared": true,
+     "components": [
+      {
+       "name": "Мітболи",
+       "ingredients": [
+        {
+         "name": "Курячий фарш",
+         "person_tag": null,
+         "roman_portion": "125 г",
+         "wife_portion": "125 г",
+         "total": "1000 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Яйця",
+         "person_tag": null,
+         "roman_portion": "110 г",
+         "wife_portion": "110 г",
+         "total": "880 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Цибуля ріпчаста",
+         "person_tag": null,
+         "roman_portion": "20 г",
+         "wife_portion": "20 г",
+         "total": "160 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Оливкова олія",
+         "person_tag": null,
+         "roman_portion": "5 г",
+         "wife_portion": "5 г",
+         "total": "40 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      },
+      {
+       "name": "Гречка",
+       "ingredients": [
+        {
+         "name": "Гречка (суха)",
+         "person_tag": null,
+         "roman_portion": "60 г",
+         "wife_portion": "60 г",
+         "total": "480 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      },
+      {
+       "name": "Салат",
+       "ingredients": [
+        {
+         "name": "Огірки",
+         "person_tag": null,
+         "roman_portion": "100 г",
+         "wife_portion": "100 г",
+         "total": "— (свіжий щодня)",
+         "is_fresh": true,
+         "pkg_note": null
+        },
+        {
+         "name": "Помідори",
+         "person_tag": null,
+         "roman_portion": "100 г",
+         "wife_portion": "100 г",
+         "total": "— (свіжий щодня)",
+         "is_fresh": true,
+         "pkg_note": null
+        }
+       ]
+      }
+     ],
+     "macros": {
+      "roman": {
+       "kcal": 656,
+       "protein": 45,
+       "fat": 33,
+       "carbs": 47
+      },
+      "wife": {
+       "kcal": 656,
+       "protein": 45,
+       "fat": 33,
+       "carbs": 47
+      }
+     }
+    },
+    {
+     "type": "Вечеря",
+     "name": "Куряча грудка з картоплею та броколі",
+     "shared": true,
+     "components": [
+      {
+       "name": "Стегно",
+       "ingredients": [
+        {
+         "name": "Куряча грудка",
+         "person_tag": null,
+         "roman_portion": "125 г",
+         "wife_portion": "125 г",
+         "total": "1000 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Оливкова олія",
+         "person_tag": null,
+         "roman_portion": "8 г",
+         "wife_portion": "8 г",
+         "total": "64 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      },
+      {
+       "name": "Овочі",
+       "ingredients": [
+        {
+         "name": "Картопля",
+         "person_tag": null,
+         "roman_portion": "350 г",
+         "wife_portion": "350 г",
+         "total": "2800 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Броколі",
+         "person_tag": null,
+         "roman_portion": "100 г",
+         "wife_portion": "100 г",
+         "total": "800 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Болгарський перець",
+         "person_tag": null,
+         "roman_portion": "80 г",
+         "wife_portion": "80 г",
+         "total": "640 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      }
+     ],
+     "macros": {
+      "roman": {
+       "kcal": 533,
+       "protein": 40,
+       "fat": 11,
+       "carbs": 70
+      },
+      "wife": {
+       "kcal": 533,
+       "protein": 40,
+       "fat": 11,
+       "carbs": 70
+      }
+     }
+    }
+   ]
+  },
+  "B": {
+   "prep_day": "Четвер",
+   "days": 3,
+   "label": "Пт–Нд",
+   "meals": [
+    {
+     "type": "Сніданок",
+     "name": "Сирна запіканка з яблуками",
+     "shared": true,
+     "components": [
+      {
+       "name": "Запіканка",
+       "ingredients": [
+        {
+         "name": "Сир кисломолочний 5%",
+         "person_tag": null,
+         "roman_portion": "190 г",
+         "wife_portion": "190 г",
+         "total": "1140 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Яйця",
+         "person_tag": null,
+         "roman_portion": "55 г",
+         "wife_portion": "55 г",
+         "total": "330 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Яблуко",
+         "person_tag": null,
+         "roman_portion": "80 г",
+         "wife_portion": "80 г",
+         "total": "480 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      }
+     ],
+     "macros": {
+      "roman": {
+       "kcal": 429,
+       "protein": 38,
+       "fat": 23,
+       "carbs": 17
+      },
+      "wife": {
+       "kcal": 429,
+       "protein": 38,
+       "fat": 23,
+       "carbs": 17
+      }
+     }
+    },
+    {
+     "type": "Обід",
+     "name": "Спагеті з мітболами та томатним соусом",
+     "shared": true,
+     "components": [
+      {
+       "name": "Мітболи",
+       "ingredients": [
+        {
+         "name": "Курячий фарш",
+         "person_tag": null,
+         "roman_portion": "84 г",
+         "wife_portion": "84 г",
+         "total": "504 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      },
+      {
+       "name": "Спагеті",
+       "ingredients": [
+        {
+         "name": "Макарони Metro Chef (сухі)",
+         "person_tag": null,
+         "roman_portion": "100 г",
+         "wife_portion": "100 г",
+         "total": "600 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      },
+      {
+       "name": "Соус",
+       "ingredients": [
+        {
+         "name": "Консервовані томати різані",
+         "person_tag": null,
+         "roman_portion": "100 г",
+         "wife_portion": "100 г",
+         "total": "600 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Оливкова олія",
+         "person_tag": null,
+         "roman_portion": "5 г",
+         "wife_portion": "5 г",
+         "total": "30 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      }
+     ],
+     "macros": {
+      "roman": {
+       "kcal": 560,
+       "protein": 28,
+       "fat": 16,
+       "carbs": 74
+      },
+      "wife": {
+       "kcal": 560,
+       "protein": 28,
+       "fat": 16,
+       "carbs": 74
+      }
+     }
+    },
+    {
+     "type": "Вечеря",
+     "name": "Чилі кон карне з булгуром",
+     "shared": true,
+     "components": [
+      {
+       "name": "Чилі",
+       "ingredients": [
+        {
+         "name": "Фарш яловичий",
+         "person_tag": null,
+         "roman_portion": "167 г",
+         "wife_portion": "167 г",
+         "total": "1002 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Консервовані томати різані",
+         "person_tag": null,
+         "roman_portion": "100 г",
+         "wife_portion": "100 г",
+         "total": "600 г",
+         "is_fresh": false,
+         "pkg_note": null
+        },
+        {
+         "name": "Цибуля ріпчаста",
+         "person_tag": null,
+         "roman_portion": "40 г",
+         "wife_portion": "40 г",
+         "total": "240 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      },
+      {
+       "name": "Булгур",
+       "ingredients": [
+        {
+         "name": "Булгур (сухий)",
+         "person_tag": null,
+         "roman_portion": "90 г",
+         "wife_portion": "90 г",
+         "total": "540 г",
+         "is_fresh": false,
+         "pkg_note": null
+        }
+       ]
+      }
+     ],
+     "macros": {
+      "roman": {
+       "kcal": 617,
+       "protein": 42,
+       "fat": 18,
+       "carbs": 71
+      },
+      "wife": {
+       "kcal": 617,
+       "protein": 42,
+       "fat": 18,
+       "carbs": 71
+      }
+     }
+    }
+   ]
+  }
+ }
+}
