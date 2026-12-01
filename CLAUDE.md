@@ -68,6 +68,11 @@ pnpm format         # Prettier (CI runs format:check)
 pnpm exec supabase <cmd>   # Supabase CLI is a devDependency, no global install
 ```
 Env: `apps/web/.env.local` (шаблон — `apps/web/.env.example`). Node — версія з `.nvmrc`.
+
+Інфраструктура:
+- GitHub: github.com/inf25znc1/meal-prep (private), CI — `.github/workflows/ci.yml`
+- Cloudflare Pages: https://meal-prep-98n.pages.dev — автодеплой з `main` (build `pnpm build`, output `apps/web/dist`)
+- Supabase project ref: `qdnflclohmdlasokelbd`. CLI прилінкований; команди до віддаленої БД — з `--remote`
 (Додай/онови цей розділ, коли скрипти зміняться.)
 
 ---
